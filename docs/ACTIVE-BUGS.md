@@ -27,7 +27,7 @@ Bug Report dialog → Supabase `bug_reports`), and anything you log by hand.
 ## 🤖 Daily health check
 
 <!-- AUTOMATED-CHECKS:START -->
-**Last run:** 2026-12-17 13:13 UTC · [run log](https://github.com/calebohara/Portable-BAS-Toolkit/actions/runs/50060209932)
+**Last run:** 2026-12-18 13:12 UTC · [run log](https://github.com/calebohara/Portable-BAS-Toolkit/actions/runs/50301666332)
 
 > ✅ All automated checks passed.
 
@@ -47,7 +47,7 @@ Bug Report dialog → Supabase `bug_reports`), and anything you log by hand.
 Open rows from the Supabase `bug_reports` table (submitted via the in-app Bug Report dialog).
 
 <!-- USER-REPORTS:START -->
-**2** open reports as of 2026-12-17 13:13 UTC.
+**2** open reports as of 2026-12-18 13:12 UTC.
 
 | Opened | Sev | Status | Title | Page | Version | By |
 |--------|-----|--------|-------|------|---------|----|
